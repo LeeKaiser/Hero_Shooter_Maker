@@ -179,7 +179,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileMovement
   Speed: 50
-  Gravity: 9.8
+  Gravity: 0
   EnemyHitRads: 0.125
   AllyHitRads: 0.25
   ObstacleHitRads: 0.125
