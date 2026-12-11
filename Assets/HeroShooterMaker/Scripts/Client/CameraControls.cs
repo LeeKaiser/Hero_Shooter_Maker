@@ -60,14 +60,18 @@ namespace HeroShooterMaker.Controls
             Cursor.lockState = CursorLockMode.Locked;
         }
 
-        private void Start()
+        public void ConnectToCharacter(InputConverter input, GameObject cameraTarget, Transform aimTarget)
         {
-            _input = GetComponent<InputConverter>();
-            _lookAngles.x = CinemachineCameraTarget.transform.rotation.eulerAngles.y;
+            _input = input;
+            CinemachineCameraTarget = cameraTarget;
+            AimTarget = aimTarget;
+            _lookAngles.x = cameraTarget.transform.rotation.eulerAngles.y;   // was in Start
+            _lookAngles.y = 0f;
         }
 
         private void LateUpdate()
         {
+            if (_input == null || CinemachineCameraTarget == null || AimTarget == null) return;
             ApplyLookRotation();
             ProjectAimTarget();
         }

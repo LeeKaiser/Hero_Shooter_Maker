@@ -17,6 +17,7 @@ namespace HeroShooterMaker.Client
         public UIBar healthBar;
         [SerializeField] CinemachineCamera cinemachine;
         InputListener listener;
+        [SerializeField] CameraControls cameraControls;   // or GetComponent in Start
 
         void Start()
         {
@@ -43,7 +44,12 @@ namespace HeroShooterMaker.Client
             Transform cameraRoot = CharacterReference.PlayerArmature.transform.Find("PlayerCameraRoot");
             cinemachine.LookAt = cameraRoot;
             cinemachine.Follow = cameraRoot;
-            listener.SetInputConverter(CharacterReference.PlayerArmature.GetComponent<InputConverter>());
+
+            InputConverter converter = CharacterReference.PlayerArmature.GetComponent<InputConverter>();
+            listener.SetInputConverter(converter);
+            cameraControls.ConnectToCharacter(converter, cameraRoot.gameObject,
+                                            CharacterReference.transform.Find("AimTarget"));
+            
             PlayerCanvas.characterReference = CharacterReference;
             PlayerCanvas.SetUpNewUI();
             CharacterReference.PlayerArmature.GetComponent<AIProcess>().enabled = false;

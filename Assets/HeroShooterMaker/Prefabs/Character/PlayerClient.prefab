@@ -29,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 934412128509908990}
   serializedVersion: 2
   m_LocalRotation: {x: 0.034799952, y: -0.014680439, z: 0.00050550536, w: 0.99928635}
-  m_LocalPosition: {x: 1024.373, y: 908.2053, z: -1822.003}
+  m_LocalPosition: {x: 1027.2954, y: 907.2053, z: -1825.6293}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -305,6 +305,7 @@ GameObject:
   - component: {fileID: 6738360166723796098}
   - component: {fileID: 2474858069244727974}
   - component: {fileID: 1476252380010189367}
+  - component: {fileID: 4906332528141677908}
   m_Layer: 0
   m_Name: PlayerClient
   m_TagString: Untagged
@@ -456,6 +457,7 @@ MonoBehaviour:
   PlayerCanvas: {fileID: 1884166111313981093}
   healthBar: {fileID: 8248340760489788014}
   cinemachine: {fileID: 2864935958511854657}
+  cameraControls: {fileID: 4906332528141677908}
 --- !u!114 &2474858069244727974
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -485,6 +487,30 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HeroShooterMakerDemo.UIMessageText
   Text: {fileID: 3247166071413925700}
+--- !u!114 &4906332528141677908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1836561720539166733}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40877573dc5c475298a4b0043ae2c6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HeroShooterMaker.Controls.CameraControls
+  CinemachineCameraTarget: {fileID: 0}
+  pitchUpperLimit: 89
+  pitchLowerLimit: -89
+  pitchOverride: 0
+  cameraLocked: 0
+  CameraSensitivityX: 5
+  CameraSensitivityY: 5
+  AimTarget: {fileID: 0}
+  ClickLayers:
+    serializedVersion: 2
+    m_Bits: 8
+  FallbackAimDistance: 100
 --- !u!1 &2115592557977617702
 GameObject:
   m_ObjectHideFlags: 0
