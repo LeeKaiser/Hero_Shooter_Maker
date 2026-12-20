@@ -27,23 +27,6 @@ namespace HeroShooterMaker.MatchSystem
         {
             EventBus<TeamCompleteObjective>.Unsubscribe(DeclareWinner);
         }
-        public void GenerateMatch()
-        {
-            //load in map
-            //generate team
-            //generate team members with their character information
-            Invoke("EnableMatchObjects", 0.1f);
-        }
-
-        void EnableMatchObjects()
-        {
-            client.gameObject.SetActive(true);
-            foreach (var team in TeamsInMatch)
-            {
-                team.gameObject.SetActive(true);
-            }
-        }
-
         //Declare Winner
         //event called when a team completes their objective
         //Customize for your game
