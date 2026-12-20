@@ -18,7 +18,7 @@ namespace HeroShooterMaker.Character
         public CharStats Stats;
 
         [Tooltip("Team the player belongs to")]
-        public TeamManager PlayerAllegience; //set to team object 
+        public TeamManager PlayerAllegiance; //set to team object 
         [Tooltip("The way player moves")]
         public MovementStyles.MovementStyle MovementStyle;
 

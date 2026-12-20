@@ -23,39 +23,7 @@ namespace HeroShooterMaker.CharacterEvents
     //moving related
     public struct PlayerMove{
         public CharCore playerIdentity;
+        public bool moving;
     }
 
-    public struct PlayerMoveForward{
-        public CharCore playerIdentity;
-    }
-
-    public struct PlayerMoveStrafe{
-        public CharCore playerIdentity;
-    }
-
-    public struct PlayerMoveBackward{
-        public CharCore playerIdentity;
-    }
-
-    public struct PlayerStopMove{
-        public CharCore playerIdentity;
-    }
-
-
-    //crouching related
-    public struct PlayerStartCrouch{
-        public CharCore playerIdentity;
-    }
-
-    public struct PlayerHoldCrouch{
-        public CharCore playerIdentity;
-    }
-
-    public struct PlayerReleaseCrouch{
-        public CharCore playerIdentity;
-    }
-
-    public struct PlayerNotCrouch{
-        public CharCore playerIdentity;
-    }
 }

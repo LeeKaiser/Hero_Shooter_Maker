@@ -30,8 +30,8 @@ namespace HeroShooterMaker.AI
         void Start()
         {
             playerReference = transform.GetComponentInParent<CharCore>();
-            TeamMask = playerReference.PlayerAllegience.TeamLayer;
-            EnemyMask = playerReference.PlayerAllegience.EnemyLayer;
+            TeamMask = playerReference.PlayerAllegiance.TeamLayer;
+            EnemyMask = playerReference.PlayerAllegiance.EnemyLayer;
 
         }
 

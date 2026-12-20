@@ -22,7 +22,7 @@ namespace HeroShooterMakerDemo
             {
                 return;
             }
-            if (hitTarget.TargetPlayer.PlayerAllegience == playerReference.PlayerAllegience)
+            if (hitTarget.TargetPlayer.PlayerAllegiance == playerReference.PlayerAllegiance)
             {
                 return;
             }
