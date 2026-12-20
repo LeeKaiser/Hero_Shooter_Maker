@@ -23,7 +23,7 @@ namespace HeroShooterMaker.Client
         {
             listener = GetComponent<InputListener>();
             GetComponent<ClientDamageNumber>().CharacterReference = CharacterReference;
-            ConnectToPlayer();
+            ConnectToCharacter();
         }
 
         void Update()
@@ -34,12 +34,7 @@ namespace HeroShooterMaker.Client
             }
         }
 
-        void GeneratePlayer()
-        {
-
-        }
-
-        public void ConnectToPlayer()
+        public void ConnectToCharacter()
         {
             Transform cameraRoot = CharacterReference.PlayerArmature.transform.Find("PlayerCameraRoot");
             cinemachine.LookAt = cameraRoot;

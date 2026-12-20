@@ -51,7 +51,7 @@ namespace HeroShooterMaker.MatchSystem
         {
             foreach (CharCore member in TeamMembers)
             {
-                member.PlayerAllegience = this;
+                member.PlayerAllegiance = this;
             }
         }
 

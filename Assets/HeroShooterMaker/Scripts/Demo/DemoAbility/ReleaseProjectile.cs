@@ -57,7 +57,7 @@ namespace HeroShooterMakerDemo
             //set projectile settings
             ProjectileInfo atkInfo = attackObj.GetComponent<ProjectileInfo>();
             atkInfo.OwningPlayer = playerReference;
-            atkInfo.AttackAllegience = playerReference.PlayerAllegience;
+            atkInfo.AttackAllegience = playerReference.PlayerAllegiance;
 
             //use a charge
             ConsumeCharge(1);

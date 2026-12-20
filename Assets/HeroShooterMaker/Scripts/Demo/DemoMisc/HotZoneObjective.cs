@@ -32,7 +32,7 @@ namespace HeroShooterMakerDemo
             CharCore player = other.gameObject.GetComponentInParent<CharCore>();
             if (player != null)
             {
-                TeamManager team = player.PlayerAllegience;
+                TeamManager team = player.PlayerAllegiance;
                 if (team == null)
                 {
                     return;

@@ -15,7 +15,7 @@ public class ProjectileShooter : MonoBehaviour
 
         ProjectileInfo atkInfo = attackObj.GetComponent<ProjectileInfo>();
         atkInfo.OwningPlayer = TestOwner;
-        atkInfo.AttackAllegience = TestOwner.PlayerAllegience;
+        atkInfo.AttackAllegience = TestOwner.PlayerAllegiance;
         yield return new WaitForSeconds(1);
         StartCoroutine(SpawnProjectile());
     }

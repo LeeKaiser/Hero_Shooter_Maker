@@ -249,6 +249,11 @@ namespace HeroShooterMaker.Controls
             movement += _externalForceDirection.normalized * _externalForceVelocity;
 
             _controller.Move(movement * Time.deltaTime);
+
+            PlayerMove moveEvent = new PlayerMove();
+            moveEvent.playerIdentity = GetComponentInParent<CharCore>();
+            moveEvent.moving = (movement != Vector3.zero);
+            EventBus<PlayerMove>.Invoke(moveEvent);
         }
 
         private float DetermineSpeed(Vector2 moveInput)
