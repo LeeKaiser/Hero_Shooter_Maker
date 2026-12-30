@@ -26,7 +26,7 @@ namespace HeroShooterMaker.Character
         [Tooltip("Third person controller script")]
         public ThirdPersonController PlayerMovement;
         [Tooltip("Ability Manager script")]
-        public AbilityManager AbilityManage;
+        public AbilityManager CharAbilityManager;
         [Tooltip("Player's armature")]
         public GameObject PlayerArmature;
         [Tooltip("Player's alive status (true if alive, false if dead)")]
@@ -58,7 +58,7 @@ namespace HeroShooterMaker.Character
         //add operation for match load
         void Awake()
         {
-            AbilityManage = GetComponent<AbilityManager>();
+            CharAbilityManager = GetComponent<AbilityManager>();
             PlayerArmature = transform.Find("PlayerArmature").gameObject;
             PlayerMovement = PlayerArmature.GetComponent<ThirdPersonController>();
         }

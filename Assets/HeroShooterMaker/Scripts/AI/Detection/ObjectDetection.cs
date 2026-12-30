@@ -58,7 +58,7 @@ namespace HeroShooterMaker.AI
             if (!hasCompletedSetUp)
             {
                 CharCore selfReference = transform.GetComponentInParent<CharCore>();
-                selfSummary.SetValues(selfReference, selfReference.AbilityManage, transform, transform, 999f);
+                selfSummary.SetValues(selfReference, selfReference.CharAbilityManager, transform, transform, 999f);
                 currentContext.Init(PlayerReference, knownAllyList, knownEnemyList, selfSummary);
                 hasCompletedSetUp = true;
             }
@@ -110,7 +110,7 @@ namespace HeroShooterMaker.AI
                     if (obj.collider.gameObject == gameObject)
                     {
                         CharCore selfReference = transform.GetComponentInParent<CharCore>();
-                        selfSummary.SetValues(selfReference, selfReference.AbilityManage, transform, transform, 999f);
+                        selfSummary.SetValues(selfReference, selfReference.CharAbilityManager, transform, transform, 999f);
                     }
                     //check if its teammate
                     else if ((1 << player.gameObject.layer) == TeamMask)
@@ -145,7 +145,7 @@ namespace HeroShooterMaker.AI
                 summary = new PlayerSummary();
                 knownAllyList.Add(player, summary);
             }
-            summary.SetValues(player, player.AbilityManage,
+            summary.SetValues(player, player.CharAbilityManager,
                 armatureTransform, transform, AllyMemoryExpirationTime);
         }
 
@@ -165,7 +165,7 @@ namespace HeroShooterMaker.AI
                         summary = new PlayerSummary();
                         knownEnemyList.Add(player, summary);
                     }
-                    summary.SetValues(player, player.AbilityManage,
+                    summary.SetValues(player, player.CharAbilityManager,
                         armatureTransform, transform, EnemyMemoryExpirationTime);
                 }
             }
