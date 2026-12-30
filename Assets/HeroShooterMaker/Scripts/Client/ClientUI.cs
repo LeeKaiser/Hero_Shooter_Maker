@@ -31,7 +31,7 @@ namespace HeroShooterMaker.Client
                 Destroy(abilUI);
             }
             AbilitiesInUI.Clear();
-            foreach (Ability ability in characterReference.AbilityManage.GetAbilList())
+            foreach (Ability ability in characterReference.CharAbilityManager.GetAbilList())
             {
                 AddAbilityUI(ability);
             }
