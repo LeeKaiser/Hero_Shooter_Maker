@@ -8,7 +8,7 @@ Made on Unity editor version 6000.4.2f1
 
 Made on MacOS (theoretically should work on Windows as well)
 
-The primary content and demo is placed in assets/HeroShooterMaker
+The documentations for HSM are organized based on the directories in the script folder.
 
 ## Player Focused Feature
 - Movement & camera controls 
